@@ -1,6 +1,8 @@
 # KoinX | Crypto Taxes and Portfolio Intelligence
 ## High-Fidelity Tax Loss Harvesting Simulator Dashboard
 
+🚀 **Live Deployment Link:** [koinxharvest.vercel.app](https://koinxharvest.vercel.app/)
+
 Welcome to the **KoinX Tax Loss Harvesting Simulator**! This is a modern, high-fidelity, and fully responsive dashboard application built with **React, Vite, and Vanilla CSS** (without relying on TailwindCSS to ensure 100% custom styling control). 
 
 It provides an interactive capital gains simulator dashboard that immediately focuses on key calculator parameters on load. The application is completely written in **standard JavaScript (.jsx/.js)** and utilizes a **self-made persistent LocalStorage Database API** with simulated asynchronous loading states.
