@@ -7,6 +7,16 @@ It provides an interactive capital gains simulator dashboard that immediately fo
 
 ---
 
+## 📸 Figma Design Wireframes (Target Layouts)
+
+To achieve maximum fidelity, we remodeled the entire application to faithfully implement the design family and columns spacing of the provided Figma mockups:
+
+| Desktop Figma Wireframe | Mobile Figma Wireframe |
+| :---: | :---: |
+| ![Desktop Figma Wireframe](./src/assets/figma_desktop.png) | ![Mobile Figma Wireframe](./src/assets/figma_mobile.png) |
+
+---
+
 ## 🌟 Core Features
 
 ### 1. High-Fidelity KoinX Branding & Crisp Visuals
