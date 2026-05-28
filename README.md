@@ -17,6 +17,20 @@ To achieve maximum fidelity, we remodeled the entire application to faithfully i
 
 ---
 
+## 🚀 Live Application Showcase (Implemented UI)
+
+Here is the actual running high-fidelity implementation of the tax simulator dashboard, demonstrating the side-by-side gains layout, simulation summaries, and fully responsive holdings table:
+
+### 1. Interactive Capital Gains & Summary Sidebar
+![Vibrant Live Dashboard](./src/assets/dashboard_live.png)
+*Renders a custom disclaimers accordion, side-by-side **Pre-Harvesting** vs **After-Harvesting** comparison cards, glowing gains highlights, and real-time savings recommendations.*
+
+### 2. Stacked Simulator Table & Dynamic Amount to Sell
+![Simulator Table with Checked Row](./src/assets/table_live.png)
+*Demonstrates a checked Ethereum (ETH) row, highlighting custom checkboxes, stacked balances and Unit/Total Price sub-rows, and the dynamic Amount to Sell neon-blue indicator.*
+
+---
+
 ## 🌟 Core Features
 
 ### 1. High-Fidelity KoinX Branding & Crisp Visuals
